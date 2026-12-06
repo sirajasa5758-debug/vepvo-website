@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500">
+<defs>
+ <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb06d"/><stop offset=".28" stop-color="#f07b32"/><stop offset=".62" stop-color="#c34d1e"/><stop offset="1" stop-color="#873412"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7b2e12"/><stop offset=".5" stop-color="#b64b1c"/><stop offset="1" stop-color="#5d260f"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d8" stop-opacity=".95"/><stop offset=".35" stop-color="#ffd0a0" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<ellipse cx="320" cy="426" rx="190" ry="25" fill="#5b321d" opacity=".2" filter="url(#shadow)"/>
+<!-- dimensional V ribbon -->
+<path d="M118 82 L211 82 L309 316 L409 82 L503 82 L357 418 Q340 451 309 451 Q278 451 262 418 Z" fill="url(#side)" transform="translate(17 10)"/>
+<path d="M104 66 L199 66 L302 302 L403 66 L500 66 L352 405 Q336 437 305 437 Q274 437 258 405 Z" fill="url(#front)"/>
+<path d="M104 66 L199 66 L302 302 L403 66 L500 66 L472 121 L402 121 L331 344 Q319 375 305 375 Q289 375 277 344 L191 121 L132 121 Z" fill="url(#shine)" opacity=".7"/>
+<path d="M113 75 L194 75 L299 314" fill="none" stroke="#fff0d9" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+<path d="M490 75 L408 75 L311 309" fill="none" stroke="#6d2d13" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+<path d="M258 405 Q276 443 305 443 Q335 443 352 405" fill="none" stroke="#7b3214" stroke-width="9" opacity=".5"/>
+</svg>
